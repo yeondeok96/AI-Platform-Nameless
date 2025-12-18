@@ -24,13 +24,9 @@ function Header({ user, onLoginClick, onLogout }) {
           <div className="headerlogo">LOGO</div>
         </div>
 
-<<<<<<< HEAD
-        {/* ===================박유진===================  */}
-=======
         {/*====================================================*/}
         {/* =================== 박유진 START =================== */}
         {/*================================================== */}
->>>>>>> acf915c (20251219)
         <div className="headerright">
           {/* 언어 선택 */}
           <div className="dropdown">
@@ -43,30 +39,6 @@ function Header({ user, onLoginClick, onLogout }) {
             >
               <i className="bi bi-globe"></i>
             </button>
-<<<<<<< HEAD
-
-            <ul className="dropdown-menu dropdown-menu-end">
-              <li>
-                <button
-                  className="dropdown-item"
-                  onClick={() => changeLang("KO")}
-                >
-                  한국어
-                </button>
-              </li>
-              <li>
-                <button
-                  className="dropdown-item"
-                  onClick={() => changeLang("EN")}
-                >
-                  English
-                </button>
-              </li>
-            </ul>
-          </div>
-          {/* ===================박유진===================  */}
-=======
->>>>>>> acf915c (20251219)
 
             <ul className="dropdown-menu dropdown-menu-end">
               <li>
@@ -99,10 +71,10 @@ function Header({ user, onLoginClick, onLogout }) {
   );
 }
 
-
 /* =========================
    MAIN SECTION
    ========================= */
+
 function Main() {
   return (
     <section className="main">
@@ -501,24 +473,6 @@ function Audio() {
       <div className="wrap center">
         <h2 className="title">AUDIO</h2>
 
-<<<<<<< HEAD
-{/* ===================박유진===================  */}
-        <div className="audio">
-          <div className="audiobox">
-            <audio
-              controls
-              controlsList="nodownload noplaybackrate"
-              className="audioplayer"
-            >
-              <source src="/sample.mp3" type="audio/mpeg" />
-              브라우저가 오디오 태그를 지원하지 않습니다.
-            </audio>
-
-          </div>
-        </div>
-      </div>
-{/* ===================박유진===================  */}
-=======
          {/*====================================================*/}
         {/* =================== 박유진 START =================== */}
         {/*================================================== */}
@@ -534,7 +488,6 @@ function Audio() {
        {/*====================================================*/}
         {/* =================== 박유진 END =================== */}
         {/*================================================== */}
->>>>>>> acf915c (20251219)
 
       <div className="band">
         <div className="bandin center">
@@ -568,13 +521,9 @@ function Footer() {
             <span className="footertxt">VIDEO</span>
             <span className="footertxt">AUDIO</span>
           </div>
-<<<<<<< HEAD
-          {/* ===================박유진===================  */}
-=======
            {/*====================================================*/}
         {/* =================== 박유진 START =================== */}
         {/*================================================== */}
->>>>>>> acf915c (20251219)
           <div className="footerright">
             <div className="snslogo">
               <div className="snslogo">
@@ -594,21 +543,13 @@ function Footer() {
                   <i className="bi bi-instagram"></i>
                 </span>
               </div>
-<<<<<<< HEAD
-
-=======
->>>>>>> acf915c (20251219)
             </div>
           </div>
         </div>
       </div>
-<<<<<<< HEAD
-      {/* ===================박유진===================  */}
-=======
        {/*====================================================*/}
         {/* =================== 박유진 END=================== */}
         {/*================================================== */}
->>>>>>> acf915c (20251219)
       <div className="footercopy">
         <div className="wrap copy">@2025 All right reserved</div>
       </div>
