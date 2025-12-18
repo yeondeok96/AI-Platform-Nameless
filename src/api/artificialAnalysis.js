@@ -1,7 +1,3 @@
-// src/api/artificialAnalysis.js
-// 기본은 '/api/...' (CRA 프록시) 사용
-// 프록시가 안 먹거나(포트가 다르면) 자동으로 5001 → 5000 재시도
-
 async function readErrorText(res) {
   try {
     return await res.text();
@@ -15,7 +11,7 @@ function isAbsoluteUrl(u) {
 }
 
 function devFallbackBases() {
-  // mac에서 python app.py = 5001, flask run = 5000 케이스가 흔함
+  // python app.py = 5001, flask run = 5000 
   return ["http://localhost:5001", "http://localhost:5000"];
 }
 
@@ -44,7 +40,7 @@ async function fetchJson(url) {
       (window.location.hostname === "localhost" ||
         window.location.hostname === "127.0.0.1");
 
-    // 2) 개발환경에서 /api/* 가 실패하면 백엔드 포트로 자동 재시도
+    // /api/* 가 실패 시 재시도
     if (isDev && isApiPath && !isAbsoluteUrl(url)) {
       const tried = [url];
 
@@ -55,7 +51,6 @@ async function fetchJson(url) {
         try {
           return await tryFetchJsonOnce(alt);
         } catch {
-          // 계속 시도
         }
       }
 
@@ -65,8 +60,6 @@ async function fetchJson(url) {
           `\n\n마지막 오류: ${msg}`
       );
     }
-
-    // 3) 그 외는 원래 오류 유지
     throw err;
   }
 }

@@ -1,4 +1,3 @@
-// src/components/BorderBeam.js
 import React, { useMemo } from "react";
 
 /**
@@ -16,7 +15,6 @@ export default function BorderBeam({
   baseOpacity = 0.25, // 기본 연속선 강도
   style,
 }) {
-  // SVG stroke는 중앙 기준으로 그려지므로, 정확히 경계선을 따르려면 half inset
   const inset = borderWidth / 2;
 
   // mask id 충돌 방지
@@ -37,7 +35,7 @@ export default function BorderBeam({
             {/* 기본: 전부 숨김 */}
             <rect x="0" y="0" width="100%" height="100%" fill="black" />
 
-            {/* 움직이는 하이라이트(마스크용) */}
+            {/* 움직이는 하이라이트 */}
             <rect
               className={`borderBeamMaskRect ${reverse ? "reverse" : ""}`}
               x={inset}
@@ -62,7 +60,7 @@ export default function BorderBeam({
           </mask>
         </defs>
 
-        {/* 1) 연속 기본 테두리 */}
+        {/* 연속 기본 테두리 */}
         <rect
           x={inset}
           y={inset}
@@ -79,7 +77,7 @@ export default function BorderBeam({
           opacity={baseOpacity}
         />
 
-        {/* 2) 하이라이트 mask view */}
+        {/* mask view */}
         <rect
           x={inset}
           y={inset}
