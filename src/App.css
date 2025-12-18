@@ -1,0 +1,779 @@
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+}
+
+/* 전체 */
+.app {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  background: #000;
+}
+
+/* 내부 폭 */
+.wrap {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+/* 중앙 정렬 유틸 */
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.headerin {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headerlogo {
+  width: 140px;
+  height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.headerright {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.headertxt {
+  border: none;
+  background: transparent;
+  color: rgba(255,255,255,0.9);
+  padding: 0;
+  cursor: pointer;
+}
+
+/* =========================
+   MAIN SECTION
+   ========================= */
+.main {
+  padding-top: 100px;
+  padding-bottom: 150px;
+}
+
+.mainin {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.mainlogo {
+  width: 180px;
+  height: 64px;
+  border-radius: 14px;
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+}
+
+/* search */
+.search {
+  width: 100%;
+  max-width: 800px;
+  padding: 10px 12px;
+  border-radius: 18px;
+  background: transparent;
+  position: relative;
+  z-index: 1000;
+  border: 1px solid rgba(255,255,255,0.18);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-sizing: border-box;
+
+  overflow: hidden;
+}
+
+.searchin:focus,
+.form-control:focus {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  color: #fff !important;
+}
+
+.searchin {
+  position: relative;
+  z-index: 2;
+}
+
+.form-control {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #fff !important;
+}
+
+.searchin::placeholder {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.maintext {
+  width: 860px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.text {
+  opacity: 0.85;
+  margin-top: 40px;
+}
+
+.mainbtns {
+  display: flex;
+  gap: 28px;
+  width: 100%;
+  justify-content: center;
+}
+
+.mainbtn {
+  width: 200px;
+  border: none;
+  background: rgba(255, 255, 255, 0.18);
+  color: rgba(255,255,255,0.95);
+  padding: 10px 12px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+/* menu */
+.menu {
+  width: 100%;
+  margin: 10px 0 26px;
+}
+
+.menuline {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.menuin {
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menuitems {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 140px;
+}
+
+.menuitem {
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+.menuitem.active {
+  opacity: 1;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.menuitem:not(.active):hover {
+  opacity: 1;
+}
+
+/* =========================
+   LLM SECTION
+   ========================= */
+.llmsection {
+  padding: 122px 0 42px;
+}
+
+.llmsection .title {
+  width: 940px;
+  text-align: left;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+  margin-bottom: 80px;
+}
+
+.llmsection .ctarow {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.llmsection .cta {
+  width: 240px;
+  height: 75px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: transparent;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  cursor: pointer;
+  white-space: nowrap;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-sizing: border-box;
+}
+
+.llmsection .cta:hover {
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow:
+    0 0 10px rgba(255, 255, 255, 0.25)
+}
+
+.llmsection .ctalogo {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.llmsection .ctalogoimg {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+  display: block;
+}
+
+.llmsection .ctaname {
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+/* 4 x 8 CTA GRID */
+.llmsection .ctagrid {
+  display: grid;
+  grid-template-columns: repeat(4, 240px);
+  gap: 28px;
+  justify-content: center;
+  width: 100%;
+}
+
+.llmsection .bandin {
+  opacity: 0.85;
+  text-align: center;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  gap: 10px;
+}
+
+.llmsection .ctascroll {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+.llmsection .ctascroll::-webkit-scrollbar {
+  height: 8px;
+}
+.llmsection .ctascroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 8px;
+}
+.llmsection .ctascroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+}
+
+/* =========================
+   IMAGE SECTION
+   ========================= */
+.imagesection {
+  padding: 122px 0 42px;
+}
+
+.imagesection .title {
+  width: 940px;
+  text-align: left;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+  margin-bottom: 80px;
+}
+
+.imagesection .imagein {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.imagesection .imagegrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 28px;
+  align-items: center;
+  justify-content: center;
+}
+
+.imagesection .imageleft,
+.imagesection .imageright {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.imagesection .ctalayout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  width: 100%;
+  justify-items: center;
+}
+
+.imagesection .cta {
+  width: 240px;
+  height: 75px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: transparent;
+  color: #fff;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  cursor: pointer;
+  white-space: nowrap;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-sizing: border-box;
+}
+
+.imagesection .cta:hover {
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow:
+    0 0 10px rgba(255, 255, 255, 0.25)
+}
+
+.imagesection .ctalogo {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.imagesection .ctalogoimg {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+  display: block;
+}
+
+.imagesection .ctaname {
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+.imagesection .box {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  opacity: 0.95;
+}
+
+.imagesection .imagebox {
+  min-height: 350px;
+}
+.imagesection .imageboxbottom {
+  min-height: 350px;
+}
+
+/* =========================
+   VIDEO SECTION
+   ========================= */
+   
+.videosection {
+  padding: 122px 0 42px; 
+}
+
+.videosection .title {
+  width: 940px;
+  text-align: left;
+  margin: 0 0 18px;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+  margin-bottom: 80px;  
+}
+
+.videosection .cta {
+  width: 240px;
+  height: 75px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: transparent;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  cursor: pointer;
+  white-space: nowrap;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-sizing: border-box;
+}
+
+.videosection .cta:hover {
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow:
+    0 0 10px rgba(255, 255, 255, 0.25)
+}
+
+.videosection .ctalogo {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.videosection .ctalogoimg {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+  display: block;
+}
+
+
+.videosection .ctaname {
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+.videosection .ctascroll {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+.videosection .ctascroll::-webkit-scrollbar {
+  height: 8px;
+}
+.videosection .ctascroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 8px;
+}
+.videosection .ctascroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+}
+
+.videosection .box {
+  width: 1440px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  box-sizing: border-box;
+  opacity: 0.95;
+}
+
+.videosection .videobox {
+  min-height: 360px;
+  max-width: 960px;
+  margin-bottom: 30px;
+}
+
+.videosection .bandin {
+  opacity: 0.85;
+  text-align: center;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  gap: 10px;
+}
+
+/* =========================
+   AUDIO SECTION
+   ========================= */
+.audiosection {
+  padding: 122px 0 42px; 
+}
+
+.audiosection .title {
+  width: 940px;
+  text-align: left;
+  margin: 0 0 18px;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+  margin-bottom: 80px;    
+}
+
+.audiosection .audio {
+  width: 500px;
+  max-width: 960px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.audiosection .audioplayer {
+  width: 100%;
+  margin-bottom: 30px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.audiosection .cta {
+  width: 240px;
+  height: 75px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: transparent;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  cursor: pointer;
+  white-space: nowrap;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-sizing: border-box;
+}
+
+.audiosection .cta:hover {
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow:
+    0 0 10px rgba(255, 255, 255, 0.25)
+}
+
+.audiosection .ctalogo {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.audiosection .ctalogoimg {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+  display: block;
+}
+
+
+.audiosection .ctaname {
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+.audiosection .ctascroll {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+.audiosection .ctascroll::-webkit-scrollbar {
+  height: 8px;
+}
+.audiosection .ctascroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 8px;
+}
+.audiosection .ctascroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+}
+
+.audiosection .bandin {
+  opacity: 0.85;
+  text-align: center;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  gap: 10px;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+.footer {
+  width: 100%;
+  margin-top: 80px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footerin {
+  height: 220px;
+  display: flex;
+  align-items: flex-start;
+  align-items: center;
+}
+
+.footerrow {
+  padding-top: 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: start;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.footermenu {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  opacity: 0.9;
+}
+
+.footertxt {
+  opacity: 0.85;
+  cursor: pointer;
+}
+
+.footerright {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.snslogo {
+  width: 160px;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.footercopy {
+  padding: 14px 0 100px;
+}
+.copy {
+  text-align: center;
+  opacity: 0.7;
+}
+
+/* =========================
+   Border Beam 
+   ========================= */
+
+.borderBeamWrap {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.borderBeamSvg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.borderBeamMaskRect {
+  animation-name: borderBeamDash;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.borderBeamMaskRect.reverse {
+  animation-name: borderBeamDashReverse;
+}
+
+@keyframes borderBeamDash {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: -100; }
+}
+
+@keyframes borderBeamDashReverse {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: 100; }
+}
+
+/* ========== 반응형 ========== */
+
+@media (max-width: 980px) {
+  .llmsection .ctalayout,
+  .imagesection .ctalayout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .imagesection .imagegrid {
+    grid-template-columns: 1fr;
+  }
+
+  .llmsection .ctagrid {
+    grid-template-columns: 1fr;
+  }
+
+  .llmsection .metricbox {
+    width: 100%;
+  }
+}
