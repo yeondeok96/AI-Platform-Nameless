@@ -24,7 +24,13 @@ function Header({ user, onLoginClick, onLogout }) {
           <div className="headerlogo">LOGO</div>
         </div>
 
+<<<<<<< HEAD
         {/* ===================박유진===================  */}
+=======
+        {/*====================================================*/}
+        {/* =================== 박유진 START =================== */}
+        {/*================================================== */}
+>>>>>>> acf915c (20251219)
         <div className="headerright">
           {/* 언어 선택 */}
           <div className="dropdown">
@@ -37,6 +43,7 @@ function Header({ user, onLoginClick, onLogout }) {
             >
               <i className="bi bi-globe"></i>
             </button>
+<<<<<<< HEAD
 
             <ul className="dropdown-menu dropdown-menu-end">
               <li>
@@ -58,7 +65,25 @@ function Header({ user, onLoginClick, onLogout }) {
             </ul>
           </div>
           {/* ===================박유진===================  */}
+=======
+>>>>>>> acf915c (20251219)
 
+            <ul className="dropdown-menu dropdown-menu-end">
+              <li>
+                <button className="dropdown-item" onClick={() => changeLang("KO")}>
+                  한국어
+                </button>
+              </li>
+              <li>
+                <button className="dropdown-item" onClick={() => changeLang("EN")}>
+                  English
+                </button>
+              </li>
+            </ul>
+          </div>
+          {/*====================================================*/}
+          {/* ===================   박유진 END   =================== */}
+           {/*================================================== */}
           {!user ? (
             <button className="headertxt" type="button" onClick={onLoginClick}>
               로그인
@@ -81,23 +106,40 @@ function Header({ user, onLoginClick, onLogout }) {
 function Main() {
   return (
     <section className="main">
-      <div className="wrap mainin">
-        <div className="mainlogo">MAIN LOGO</div>
+      <video
+        className="mainVideoBg"
+        src="/static/video/ai_graphic.mp4"
+        autoPlay
+        muted
+        loop
+        playsInline
+        preload="auto"
+      />
+      <div className="mainContent">
+        <div className="wrap mainin">
+          <div className="mainlogo">MAIN LOGO</div>
 
-        <div className="search">
-          <BorderBeam duration={4} beamSize={16} borderWidth={1} radiusPx={18} color="#ffffff" />
-          <Form.Control placeholder="Search..." aria-label="Search" className="searchin" />
-        </div>
+          <div className="search">
+            <BorderBeam
+              duration={4}
+              beamSize={16}
+              borderWidth={1}
+              radiusPx={18}
+              color="#ffffff"
+            />
+            <Form.Control
+              placeholder="Search..."
+              aria-label="Search"
+              className="searchin"
+            />
+          </div>
 
-        <div className="maintext">
-          <div className="text">CONTENTS TEXT</div>
-          <div id="metric-anchor" className="mainbtns">
-            <button className="mainbtn" type="button">
-              PROMPT NODE
-            </button>
-            <button className="mainbtn" type="button">
-              PROMPT SET
-            </button>
+          <div className="maintext">
+            <div className="text">CONTENTS TEXT</div>
+            <div id="metric-anchor" className="mainbtns">
+              <button className="mainbtn" type="button">PROMPT NODE</button>
+              <button className="mainbtn" type="button">PROMPT SET</button>
+            </div>
           </div>
         </div>
       </div>
@@ -137,7 +179,7 @@ function Menu({ menuselect, onmenuclick }) {
 }
 
 /* =========================
-   PLATFORM DATA (VIDEO)
+   PLATFORM DATA (LLM / IMAGE / VIDEO / AUDIO) - JSON
    ========================= */
 function getVideoPlatforms() {
   const list = platformsData?.platforms ? platformsData.platforms : [];
@@ -156,12 +198,61 @@ function getVideoPlatforms() {
   return list.filter((p) => typeof p?.category === "string" && p.category.includes("영상"));
 }
 
+function getLlmPlatforms() {
+  const list = platformsData?.platforms ? platformsData.platforms : [];
+
+  const byModality = list.filter((p) => {
+    const m = p?.modality;
+    if (Array.isArray(m)) return m.some((x) => String(x).toLowerCase() === "text");
+    if (typeof m === "string") return m.toLowerCase().includes("text");
+    return false;
+  });
+  if (byModality.length > 0) return byModality;
+
+  return list.filter((p) => String(p?.category || "").toLowerCase() === "llm");
+}
+
+function getImagePlatforms() {
+  const list = platformsData?.platforms ? platformsData.platforms : [];
+
+  const byModality = list.filter((p) => {
+    const m = p?.modality;
+    if (Array.isArray(m)) return m.some((x) => String(x).toLowerCase() === "image");
+    if (typeof m === "string") return m.toLowerCase().includes("image");
+    return false;
+  });
+  if (byModality.length > 0) return byModality;
+
+  return list.filter((p) => String(p?.category || "").toLowerCase().includes("image"));
+}
+
+function getAudioPlatforms() {
+  const list = platformsData?.platforms ? platformsData.platforms : [];
+
+  const byModality = list.filter((p) => {
+    const m = p?.modality;
+    if (Array.isArray(m)) return m.some((x) => String(x).toLowerCase() === "audio");
+    if (typeof m === "string") return m.toLowerCase().includes("audio");
+    return false;
+  });
+  if (byModality.length > 0) return byModality;
+
+  return list.filter((p) => String(p?.category || "").toLowerCase().includes("audio"));
+}
+
 function CTAButton({ item, fallbackLabel }) {
   const title = item?.name || fallbackLabel;
   const imgSrc = item?.image_url || null;
 
   const ctaStyle = { display: "flex", alignItems: "center", gap: "12px", paddingLeft: "35px" };
-  const logoStyle = { flex: "0 0 44px", width: "44px", height: "44px", display: "inline-flex", alignItems: "center", justifyContent: "center" };
+  const logoStyle = {
+    flex: "0 0 44px",
+    width: "44px",
+    height: "44px",
+    display: "inline-flex",
+    alignItems: "center",
+    justifyContent: "center",
+  };
   const titleStyle = { flex: "1 1 auto", minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" };
   const logoImgStyle = { width: "70%", height: "70%", objectFit: "contain", display: "block" };
 
@@ -181,24 +272,19 @@ function CTAButton({ item, fallbackLabel }) {
    LLM SECTION
    ========================= */
 function Llm() {
+  const llmPlatforms = useMemo(() => getLlmPlatforms(), []);
+  const rowItems = llmPlatforms.slice(0, 3);
+  const scrollItems = llmPlatforms.slice(0, 6);
+
   return (
     <section className="llmsection">
       <div className="wrap center">
         <h2 className="title">LLM</h2>
 
         <div className="ctarow">
-          <button className="cta" type="button">
-            <span className="ctalogo">AI</span>
-            <span className="ctaname">LLM CTA 1</span>
-          </button>
-          <button className="cta" type="button">
-            <span className="ctalogo">AI</span>
-            <span className="ctaname">LLM CTA 2</span>
-          </button>
-          <button className="cta" type="button">
-            <span className="ctalogo">AI</span>
-            <span className="ctaname">LLM CTA 3</span>
-          </button>
+          {rowItems.map((p) => (
+            <CTAButton key={p.id ?? p.name} item={p} fallbackLabel="LLM CTA" />
+          ))}
         </div>
       </div>
 
@@ -212,11 +298,8 @@ function Llm() {
       <div className="band">
         <div className="bandin center">
           <div className="ctascroll" role="region" aria-label="LLM CTA">
-            {Array.from({ length: 6 }, (_, i) => i + 1).map((n) => (
-              <button key={n} className="cta" type="button">
-                <span className="ctalogo">AI</span>
-                <span className="ctaname">LLM CTA {n}</span>
-              </button>
+            {scrollItems.map((p) => (
+              <CTAButton key={p.id ?? p.name} item={p} fallbackLabel="LLM CTA" />
             ))}
           </div>
         </div>
@@ -230,6 +313,9 @@ function Llm() {
    ========================= */
 function Category({ categoryname }) {
   const videoPlatforms = useMemo(() => getVideoPlatforms(), []);
+  const llmPlatforms = useMemo(() => getLlmPlatforms(), []);
+  const imagePlatforms = useMemo(() => getImagePlatforms(), []);
+  const audioPlatforms = useMemo(() => getAudioPlatforms(), []);
 
   if (categoryname === "VIDEO") {
     return (
@@ -244,6 +330,66 @@ function Category({ categoryname }) {
           <div className="ctagrid">
             {videoPlatforms.map((p) => (
               <CTAButton key={p.id ?? p.name} item={p} fallbackLabel="VIDEO CTA" />
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+  }
+
+  if (categoryname === "LLM") {
+    return (
+      <section className="llmsection">
+        <div className="wrap center">
+          <div>
+            <MetricPanel category={categoryname} />
+          </div>
+
+          <h2 className="title">{categoryname}</h2>
+
+          <div className="ctagrid">
+            {llmPlatforms.map((p) => (
+              <CTAButton key={p.id ?? p.name} item={p} fallbackLabel="LLM CTA" />
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+  }
+
+  if (categoryname === "IMAGE") {
+    return (
+      <section className="llmsection">
+        <div className="wrap center">
+          <div>
+            <MetricPanel category={categoryname} />
+          </div>
+
+          <h2 className="title">{categoryname}</h2>
+
+          <div className="ctagrid">
+            {imagePlatforms.map((p) => (
+              <CTAButton key={p.id ?? p.name} item={p} fallbackLabel="IMAGE CTA" />
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+  }
+
+  if (categoryname === "AUDIO") {
+    return (
+      <section className="llmsection">
+        <div className="wrap center">
+          <div>
+            <MetricPanel category={categoryname} />
+          </div>
+
+          <h2 className="title">{categoryname}</h2>
+
+          <div className="ctagrid">
+            {audioPlatforms.map((p) => (
+              <CTAButton key={p.id ?? p.name} item={p} fallbackLabel="AUDIO CTA" />
             ))}
           </div>
         </div>
@@ -279,6 +425,10 @@ function Category({ categoryname }) {
    IMAGE SECTION
    ========================= */
 function Image() {
+  const imagePlatforms = useMemo(() => getImagePlatforms(), []);
+  const leftItems = imagePlatforms.slice(0, 3);
+  const rightItems = imagePlatforms.slice(3, 6);
+
   return (
     <section className="imagesection">
       <div className="wrap center">
@@ -291,35 +441,17 @@ function Image() {
             <div className="box imagebox">IMAGE BOX</div>
 
             <div className="ctalayout">
-              <button className="cta" type="button">
-                <span className="ctalogo">AI</span>
-                <span className="ctaname">IMAGE CTA 1</span>
-              </button>
-              <button className="cta" type="button">
-                <span className="ctalogo">AI</span>
-                <span className="ctaname">IMAGE CTA 2</span>
-              </button>
-              <button className="cta" type="button">
-                <span className="ctalogo">AI</span>
-                <span className="ctaname">IMAGE CTA 3</span>
-              </button>
+              {leftItems.map((p) => (
+                <CTAButton key={p.id ?? p.name} item={p} fallbackLabel="IMAGE CTA" />
+              ))}
             </div>
           </div>
 
           <div className="imageright">
             <div className="ctalayout">
-              <button className="cta" type="button">
-                <span className="ctalogo">AI</span>
-                <span className="ctaname">IMAGE CTA 4</span>
-              </button>
-              <button className="cta" type="button">
-                <span className="ctalogo">AI</span>
-                <span className="ctaname">IMAGE CTA 5</span>
-              </button>
-              <button className="cta" type="button">
-                <span className="ctalogo">AI</span>
-                <span className="ctaname">IMAGE CTA 6</span>
-              </button>
+              {rightItems.map((p) => (
+                <CTAButton key={p.id ?? p.name} item={p} fallbackLabel="IMAGE CTA" />
+              ))}
             </div>
 
             <div className="box imagebox imageboxbottom">IMAGE BOX</div>
@@ -361,11 +493,15 @@ function Video() {
    AUDIO SECTION
    ========================= */
 function Audio() {
+  const audioPlatforms = useMemo(() => getAudioPlatforms(), []);
+  const items = audioPlatforms.slice(0, 6);
+
   return (
     <section className="audiosection">
       <div className="wrap center">
         <h2 className="title">AUDIO</h2>
 
+<<<<<<< HEAD
 {/* ===================박유진===================  */}
         <div className="audio">
           <div className="audiobox">
@@ -382,15 +518,29 @@ function Audio() {
         </div>
       </div>
 {/* ===================박유진===================  */}
+=======
+         {/*====================================================*/}
+        {/* =================== 박유진 START =================== */}
+        {/*================================================== */}
+        <div className="audio">
+          <div className="audiobox">
+            <audio controls controlsList="nodownload noplaybackrate" className="audioplayer">
+              <source src="/sample.mp3" type="audio/mpeg" />
+              브라우저가 오디오 태그를 지원하지 않습니다.
+            </audio>
+          </div>
+        </div>
+      </div>
+       {/*====================================================*/}
+        {/* =================== 박유진 END =================== */}
+        {/*================================================== */}
+>>>>>>> acf915c (20251219)
 
       <div className="band">
         <div className="bandin center">
           <div className="ctascroll" role="region" aria-label="AUDIO CTA">
-            {Array.from({ length: 6 }, (_, i) => i + 1).map((n) => (
-              <button key={n} className="cta" type="button">
-                <span className="ctalogo">AI</span>
-                <span className="ctaname">AUDIO CTA {n}</span>
-              </button>
+            {items.map((p) => (
+              <CTAButton key={p.id ?? p.name} item={p} fallbackLabel="AUDIO CTA" />
             ))}
           </div>
         </div>
@@ -418,7 +568,13 @@ function Footer() {
             <span className="footertxt">VIDEO</span>
             <span className="footertxt">AUDIO</span>
           </div>
+<<<<<<< HEAD
           {/* ===================박유진===================  */}
+=======
+           {/*====================================================*/}
+        {/* =================== 박유진 START =================== */}
+        {/*================================================== */}
+>>>>>>> acf915c (20251219)
           <div className="footerright">
             <div className="snslogo">
               <div className="snslogo">
@@ -438,12 +594,21 @@ function Footer() {
                   <i className="bi bi-instagram"></i>
                 </span>
               </div>
+<<<<<<< HEAD
 
+=======
+>>>>>>> acf915c (20251219)
             </div>
           </div>
         </div>
       </div>
+<<<<<<< HEAD
       {/* ===================박유진===================  */}
+=======
+       {/*====================================================*/}
+        {/* =================== 박유진 END=================== */}
+        {/*================================================== */}
+>>>>>>> acf915c (20251219)
       <div className="footercopy">
         <div className="wrap copy">@2025 All right reserved</div>
       </div>
@@ -504,11 +669,7 @@ export default function App() {
 
       <Footer />
 
-      <AuthModal
-        show={authOpen}
-        onHide={() => setAuthOpen(false)}
-        onAuthed={(u) => setUser(u)}
-      />
+      <AuthModal show={authOpen} onHide={() => setAuthOpen(false)} onAuthed={(u) => setUser(u)} />
     </div>
   );
 }

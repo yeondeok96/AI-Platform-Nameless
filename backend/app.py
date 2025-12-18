@@ -18,8 +18,7 @@ app.url_map.strict_slashes = False
 # =========================
 # DB / JWT Config
 # =========================
-# 기본: SQLite (개발용)
-# 운영/추천: PostgreSQL (예: postgresql+psycopg2://user:pass@host:5432/dbname)
+# SQLite 
 DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///local.db")
 app.config["SQLALCHEMY_DATABASE_URI"] = DATABASE_URL
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
@@ -104,7 +103,6 @@ def json_error(status: int, message: str, **extra):
 
 
 def require_aa_key():
-    # ✅ 키가 없으면 RuntimeError로 죽이지 말고, 401 JSON으로 반환
     if not AA_KEY:
         return False
     return True
@@ -118,7 +116,7 @@ def cached_get(cache_key: str, url: str):
         if now - saved_time < CACHE_TTL:
             return saved_data
 
-    # ✅ 여기서도 예외 던지지 않음 (라우트에서 처리)
+    # 여기서도 예외 던지지 않음 (라우트에서 처리)
     r = requests.get(url, headers={"x-api-key": AA_KEY}, timeout=15)
     r.raise_for_status()
     data = r.json()
@@ -326,7 +324,7 @@ def aa_etc():
 
 
 def get_port():
-    # ✅ 크로스플랫폼: PORT 환경변수 우선, 없으면 mac=5001 / windows=5000
+    # mac=5001 / windows=5000
     env_port = os.getenv("PORT")
     if env_port:
         try:

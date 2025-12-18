@@ -107,7 +107,7 @@ function useDragPaging(totalPages, pageIndex, setPageIndex) {
 }
 
 /* =========================================================
-   공통: 3페이지 슬라이더 (페이지별 독립 스케일 적용)
+   공통 API 
 ========================================================= */
 function PagedRankList({ pages, getValue, category }) {
   const [pageIndex, setPageIndex] = useState(0);
