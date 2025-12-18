@@ -1,0 +1,189 @@
+/* src/components/AuthModel.css */
+
+/* ---- Modal frame ---- */
+.authBackdrop {
+  background: rgba(0, 0, 0, 0.72);
+}
+
+.authDialog {
+  max-width: 750px;
+}
+
+.authContent {
+  background: #1f1f1f;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+  color: #fff;
+}
+
+/* ---- Header ---- */
+.authHeader {
+  background: #1f1f1f;
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.authTitle {
+  font-weight: 800;
+  font-size: 18px;
+}
+
+.authHeader .btn-close {
+  filter: invert(1);
+  opacity: 0.7;
+}
+.authHeader .btn-close:hover {
+  opacity: 1;
+}
+
+/* ---- Body ---- */
+.authBody {
+  padding: 10px 17px 20px;
+}
+
+.authSubtitle {
+  margin-top: 0;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.2;
+}
+
+.authTopDivider {
+  margin: 15px 0 15px;
+  border: 0;
+  border-top: 1px solid rgba(103, 103, 103, 0.678);
+}
+
+/* ---- Tabs (로그인/회원가입) ---- */
+.authTabRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.authTab {
+  height: 44px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: #2a2a2a;
+  color: rgba(255, 255, 255, 0.75);
+  font-weight: 700;
+}
+
+.authTab.active {
+  background: #1b1b1b;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+/* ---- Form ---- */
+.authForm {
+  margin-top: 18px;
+}
+
+.authGroup {
+  margin-bottom: 14px;
+}
+
+.authLabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: 8px;
+}
+
+.authInput.form-control {
+  height: 46px;
+  border-radius: 10px;
+
+  background: #1e1e1e;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  color: #ffffff;
+
+  padding: 10px 12px;
+  outline: none;
+  opacity: 1;
+}
+
+.authInput.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.authInput.form-control:focus {
+  background: #3f3f3f;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow: none;
+}
+
+/* ---- Options row ---- */
+.authOptionRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.authCheck {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  user-select: none;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.authCheck input {
+  width: 16px;
+  height: 16px;
+  accent-color: #3b4bff;
+}
+
+.authLink {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.78);
+  cursor: pointer;
+}
+
+.authLink:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+/* ---- Divider ---- */
+.authDivider {
+  margin: 16px 0 14px;
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ---- Error ---- */
+.authError {
+  color: #ff5a6a;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* ---- Primary button ---- */
+.authPrimaryBtn.btn {
+  width: 100%;
+  height: 48px;
+  border-radius: 8px;
+  font-weight: 800;
+  border: none;
+  background: #2f3bff;
+}
+
+.authPrimaryBtn.btn:hover {
+  background: #2732e8;
+}
+
+.authPrimaryBtn.btn:disabled {
+  opacity: 0.7;
+}

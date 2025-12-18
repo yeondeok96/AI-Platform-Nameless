@@ -1,0 +1,1285 @@
+{
+  "platforms": [
+    {
+      "id": 1,
+      "name": "Kling AI",
+      "category": "AI 영상 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Multimodal"
+      ],
+      "description": "텍스트 및 이미지 기반으로 고품질 영상을 생성하는 AI 비디오 생성 플랫폼",
+      "url": "https://klingai.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/kling.png"
+    },
+    {
+      "id": 2,
+      "name": "Runway",
+      "category": "AI 영상·이미지 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Editing",
+        "Multimodal"
+      ],
+      "description": "Gen-2 등 텍스트·이미지 기반 영상 생성 모델을 포함한 크리에이티브 AI 플랫폼",
+      "url": "https://runwayml.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/runway.png"
+    },
+    {
+      "id": 3,
+      "name": "Luma Dream Machine",
+      "category": "AI 영상 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Physics-based"
+      ],
+      "description": "사실적인 물리 기반 영상 생성을 지원하는 AI 영상 생성 도구",
+      "url": "https://lumalabs.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/luma.png"
+    },
+    {
+      "id": 4,
+      "name": "LTX Studio",
+      "category": "AI 영상 제작",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Workflow",
+        "Editing"
+      ],
+      "description": "스토리 기반 영상 제작을 지원하는 AI 영상 스튜디오",
+      "url": "https://ltx.studio",
+      "country": "해외",
+      "image_url": "/static/img/platforms/ltx.png"
+    },
+    {
+      "id": 5,
+      "name": "Omagic AI",
+      "category": "AI 영상 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Generative AI",
+        "3D AI"
+      ],
+      "description": "이미지/로고 등을 업로드해 3D 및 CGI 스타일 동영상을 AI로 생성하는 플랫폼",
+      "url": "https://omagic.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/omagic.png"
+    },
+    {
+      "id": 6,
+      "name": "Hailuo AI",
+      "category": "AI 영상 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Multimodal"
+      ],
+      "description": "중국 기반의 고품질 AI 영상 생성 플랫폼",
+      "url": "https://hailuoai.video",
+      "country": "해외",
+      "image_url": "/static/img/platforms/hailuo.png"
+    },
+    {
+      "id": 7,
+      "name": "Kaiber",
+      "category": "AI 영상·아트 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Style Transfer"
+      ],
+      "description": "음악과 비주얼을 결합한 AI 영상 생성 플랫폼",
+      "url": "https://kaiber.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/kaiber.png"
+    },
+    {
+      "id": 8,
+      "name": "InVideo AI",
+      "category": "AI 영상 제작",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "LLM",
+        "Template-based"
+      ],
+      "description": "마케팅 및 SNS용 영상을 빠르게 제작하는 AI 플랫폼",
+      "url": "https://invideo.io",
+      "country": "해외",
+      "image_url": "/static/img/platforms/invideo.png"
+    },
+    {
+      "id": 9,
+      "name": "HeyGen",
+      "category": "AI 아바타 영상",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "LLM",
+        "Avatar",
+        "TTS"
+      ],
+      "description": "AI 아바타를 활용한 프레젠테이션 및 설명 영상 제작 플랫폼",
+      "url": "https://www.heygen.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/heygen.png"
+    },
+    {
+      "id": 10,
+      "name": "Pictory",
+      "category": "AI 영상 요약",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "LLM",
+        "Summarization"
+      ],
+      "description": "텍스트 콘텐츠를 영상으로 자동 변환하는 AI 플랫폼",
+      "url": "https://pictory.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/pictory.png"
+    },
+    {
+      "id": 11,
+      "name": "Pollo AI",
+      "category": "AI 영상 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Multimodal"
+      ],
+      "description": "간단한 입력으로 영상을 생성하는 AI 플랫폼",
+      "url": "https://pollo.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/pollo.png"
+    },
+    {
+      "id": 12,
+      "name": "PixVerse AI",
+      "category": "AI 영상 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Multimodal"
+      ],
+      "description": "짧은 영상 및 SNS 콘텐츠 제작에 특화된 AI 플랫폼",
+      "url": "https://pixverse.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/pixverse.png"
+    },
+    {
+      "id": 13,
+      "name": "Pika",
+      "category": "AI 영상 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Multimodal"
+      ],
+      "description": "크리에이터 중심의 AI 영상 생성 플랫폼",
+      "url": "https://pika.art",
+      "country": "해외",
+      "image_url": "/static/img/platforms/pika.png"
+    },
+    {
+      "id": 14,
+      "name": "Haiper AI",
+      "category": "AI 자동화 영상",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Automation",
+        "Multimodal"
+      ],
+      "description": "콘텐츠 제작 자동화를 지원하는 AI 플랫폼",
+      "url": "https://haiper.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/haiper.png"
+    },
+    {
+      "id": 15,
+      "name": "Wan AI",
+      "category": "AI 영상 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Open-source"
+      ],
+      "description": "AI 영상 생성 모델을 체험할 수 있는 공식 데모 플랫폼",
+      "url": "https://wan.video",
+      "country": "해외",
+      "image_url": "/static/img/platforms/wan.png"
+    },
+    {
+      "id": 16,
+      "name": "Vidu",
+      "category": "AI 영상 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Multimodal"
+      ],
+      "description": "중국 기반의 고속 AI 영상 생성 플랫폼",
+      "url": "https://www.vidu.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/vidu.png"
+    },
+    {
+      "id": 17,
+      "name": "Genmo",
+      "category": "AI 영상 보조 도구",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Experimental"
+      ],
+      "description": "창작자를 위한 실험적인 AI 영상 및 모션 생성 도구",
+      "url": "https://genmo.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/genmo.png"
+    },
+    {
+      "id": 18,
+      "name": "DeeVid AI",
+      "category": "AI 영상 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Editing",
+        "Multimodal"
+      ],
+      "description": "자동 영상 생성과 편집을 지원하는 AI 플랫폼",
+      "url": "https://deevid.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/deevid.png"
+    },
+    {
+      "id": 19,
+      "name": "Steve AI",
+      "category": "AI 마케팅 영상",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Template-based",
+        "Automation"
+      ],
+      "description": "광고 및 마케팅용 영상을 빠르게 제작하는 AI 플랫폼",
+      "url": "https://www.steve.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/steve.png"
+    },
+    {
+      "id": 20,
+      "name": "Synthesia",
+      "category": "AI 아바타 영상",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "LLM",
+        "Avatar",
+        "TTS"
+      ],
+      "description": "AI 아바타를 활용한 기업용 영상 제작 플랫폼",
+      "url": "https://www.synthesia.io",
+      "country": "해외",
+      "image_url": "/static/img/platforms/synthesia.png"
+    },
+    {
+      "id": 21,
+      "name": "Veed",
+      "category": "AI 영상 편집",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "LLM",
+        "Editing"
+      ],
+      "description": "온라인 기반 AI 영상 편집 및 자막 생성 플랫폼",
+      "url": "https://www.veed.io",
+      "country": "해외",
+      "image_url": "/static/img/platforms/veed.png"
+    },
+    {
+      "id": 22,
+      "name": "Fliki",
+      "category": "AI 음성·영상 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "LLM",
+        "TTS"
+      ],
+      "description": "텍스트를 음성과 영상으로 변환하는 AI 플랫폼",
+      "url": "https://fliki.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/fliki.png"
+    },
+    {
+      "id": 23,
+      "name": "Bhuman",
+      "category": "AI 개인화 영상",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "LLM",
+        "Avatar",
+        "Personalization"
+      ],
+      "description": "개인화된 AI 영상 메시지를 대량으로 생성하는 플랫폼",
+      "url": "https://www.bhuman.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/bhuman.png"
+    },
+    {
+      "id": 24,
+      "name": "D-ID",
+      "category": "AI 아바타 영상",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Avatar",
+        "Image-to-Video"
+      ],
+      "description": "정적인 이미지를 말하는 영상으로 변환하는 AI 플랫폼",
+      "url": "https://www.d-id.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/did.png"
+    },
+    {
+      "id": 25,
+      "name": "Kapwing",
+      "category": "AI 영상 편집",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Editing",
+        "Collaboration"
+      ],
+      "description": "팀 협업에 특화된 온라인 영상 편집 플랫폼",
+      "url": "https://www.kapwing.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/kapwing.png"
+    },
+    {
+      "id": 26,
+      "name": "Vidnoz",
+      "category": "AI 아바타 영상",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "LLM",
+        "Avatar",
+        "TTS"
+      ],
+      "description": "프레젠테이션 및 설명 영상을 위한 AI 플랫폼",
+      "url": "https://www.vidnoz.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/vidnoz.png"
+    },
+    {
+      "id": 27,
+      "name": "Viggle AI",
+      "category": "AI 모션 영상",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Motion Transfer",
+        "Diffusion"
+      ],
+      "description": "캐릭터 모션 중심의 AI 영상 생성 플랫폼",
+      "url": "https://viggle.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/viggle.png"
+    },
+    {
+      "id": 28,
+      "name": "Hedra",
+      "category": "AI 캐릭터 영상",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion",
+        "Character-based"
+      ],
+      "description": "캐릭터 기반의 AI 영상 생성 플랫폼",
+      "url": "https://www.hedra.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/hedra.png"
+    },
+    {
+      "id": 29,
+      "name": "TopView AI",
+      "category": "AI 마케팅 영상",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Marketing Optimization",
+        "Automation"
+      ],
+      "description": "숏폼 광고 및 커머스 영상을 생성하는 AI 플랫폼",
+      "url": "https://www.topview.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/topview.png"
+    },
+    {
+      "id": 30,
+      "name": "Seadance AI",
+      "category": "AI 영상 생성",
+      "modality": [
+        "Video"
+      ],
+      "technology": [
+        "Diffusion"
+      ],
+      "description": "텍스트 또는 이미지를 입력으로 받아 AI가 동영상을 생성하는 영상 생성 서비스",
+      "url": "https://seadanceai.com/ko",
+      "country": "해외",
+      "image_url": "/static/img/platforms/seadance.png"
+    },
+    {
+      "id": 31,
+      "name": "ACE Step",
+      "category": "AI 음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation"
+      ],
+      "description": "단계별 음악 제작을 지원하는 AI 음악 생성 플랫폼",
+      "url": "https://acestep.io",
+      "country": "해외",
+      "image_url": "/static/img/platforms/acestep.png"
+    },
+    {
+      "id": 32,
+      "name": "AIMusicGen AI",
+      "category": "AI 음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation",
+        "LLM"
+      ],
+      "description": "텍스트 프롬프트 기반 AI 음악 생성 플랫폼",
+      "url": "https://aimusicgen.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/aimusicgen.png"
+    },
+    {
+      "id": 33,
+      "name": "AISong Fun",
+      "category": "AI 노래 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation",
+        "LLM"
+      ],
+      "description": "간단한 입력으로 노래를 생성하는 AI 서비스",
+      "url": "https://aisong.fun/ko",
+      "country": "해외",
+      "image_url": "/static/img/platforms/aisongfun.png"
+    },
+    {
+      "id": 34,
+      "name": "AIVA",
+      "category": "AI 작곡",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Composition"
+      ],
+      "description": "클래식·영화 음악 작곡에 특화된 AI 작곡 플랫폼",
+      "url": "https://www.aiva.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/aiva.png"
+    },
+    {
+      "id": 35,
+      "name": "Amper Music",
+      "category": "AI 음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation"
+      ],
+      "description": "영상 제작자를 위한 AI 배경음악 생성 서비스",
+      "url": "https://ampermusic.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/ampermusic.png"
+    },
+    {
+      "id": 36,
+      "name": "Beatoven AI",
+      "category": "AI 배경음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation"
+      ],
+      "description": "영상·팟캐스트용 배경음악 생성에 특화된 AI 플랫폼",
+      "url": "https://www.beatoven.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/beatoven.png"
+    },
+    {
+      "id": 37,
+      "name": "Boomy",
+      "category": "AI 음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation"
+      ],
+      "description": "초보자도 쉽게 음악을 만들 수 있는 AI 플랫폼",
+      "url": "https://boomy.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/boomy.png"
+    },
+    {
+      "id": 38,
+      "name": "Cuzi AI",
+      "category": "AI 음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation"
+      ],
+      "description": "간단한 입력으로 음악을 생성하는 AI 플랫폼",
+      "url": "https://cuzi.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/cuzi.png"
+    },
+    {
+      "id": 39,
+      "name": "Ecrett Music",
+      "category": "AI 배경음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation"
+      ],
+      "description": "로열티 프리 AI 배경음악 생성 플랫폼",
+      "url": "https://ecrettmusic.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/ecrettmusic.png"
+    },
+    {
+      "id": 40,
+      "name": "Endel",
+      "category": "AI 사운드스케이프",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Generative Audio"
+      ],
+      "description": "집중·휴식·수면을 위한 AI 생성 사운드 플랫폼",
+      "url": "https://endel.io",
+      "country": "해외",
+      "image_url": "/static/img/platforms/endel.png"
+    },
+    {
+      "id": 41,
+      "name": "Loudly",
+      "category": "AI 음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation"
+      ],
+      "description": "콘텐츠 제작자를 위한 로열티 프리 AI 음악 플랫폼",
+      "url": "https://www.loudly.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/loudly.png"
+    },
+    {
+      "id": 42,
+      "name": "Mubert",
+      "category": "AI 음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Generative Music"
+      ],
+      "description": "실시간으로 음악을 생성하는 AI 음악 플랫폼",
+      "url": "https://mubert.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/mubert.png"
+    },
+    {
+      "id": 43,
+      "name": "Musicful",
+      "category": "AI 음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation"
+      ],
+      "description": "간편한 워크플로의 AI 음악 제작 도구",
+      "url": "https://www.musicful.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/musicful.png"
+    },
+    {
+      "id": 44,
+      "name": "Riffusion",
+      "category": "AI 음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Diffusion",
+        "Music Generation"
+      ],
+      "description": "확산 모델을 활용한 실시간 음악 생성 플랫폼",
+      "url": "https://www.riffusion.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/riffusion.png"
+    },
+    {
+      "id": 45,
+      "name": "SongGen",
+      "category": "AI 노래 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation"
+      ],
+      "description": "간단한 설정으로 노래를 생성하는 AI 도구",
+      "url": "https://songgen.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/songgen.png"
+    },
+    {
+      "id": 46,
+      "name": "SongR",
+      "category": "AI 노래 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation",
+        "LLM"
+      ],
+      "description": "텍스트 프롬프트 기반 노래 생성 서비스",
+      "url": "https://songr.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/songr.png"
+    },
+    {
+      "id": 47,
+      "name": "Soundful",
+      "category": "AI 음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation"
+      ],
+      "description": "크리에이터를 위한 AI 음악 생성 플랫폼",
+      "url": "https://soundful.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/soundful.png"
+    },
+    {
+      "id": 48,
+      "name": "Soundraw",
+      "category": "AI 배경음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation"
+      ],
+      "description": "영상·광고용 배경음악 생성에 특화된 AI 플랫폼",
+      "url": "https://soundraw.io",
+      "country": "해외",
+      "image_url": "/static/img/platforms/soundraw.png"
+    },
+    {
+      "id": 49,
+      "name": "Suno AI",
+      "category": "AI 노래 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation",
+        "LLM"
+      ],
+      "description": "가사부터 보컬까지 자동 생성하는 AI 음악 플랫폼",
+      "url": "https://suno.ai",
+      "country": "해외",
+      "image_url": "/static/img/platforms/suno.png"
+    },
+    {
+      "id": 50,
+      "name": "Udio",
+      "category": "AI 노래 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation",
+        "LLM"
+      ],
+      "description": "고품질 보컬과 곡 구조를 생성하는 AI 음악 플랫폼",
+      "url": "https://www.udio.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/udio.png"
+    },
+    {
+      "id": 51,
+      "name": "MusicGPT",
+      "category": "AI 음악 생성",
+      "modality": [
+        "Audio"
+      ],
+      "technology": [
+        "Music Generation",
+        "LLM"
+      ],
+      "description": "프롬프트 기반 AI 음악 생성 서비스",
+      "url": "https://musicgpt.com/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/musicgpt.png"
+    },
+    {
+      "id": 52,
+      "name": "Adobe Firefly",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Diffusion",
+        "Generative AI"
+      ],
+      "description": "Adobe에서 제공하는 상업적 사용이 가능한 AI 이미지 생성 플랫폼",
+      "url": "https://firefly.adobe.com/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/adobefirefly.png"
+    },
+    {
+      "id": 53,
+      "name": "AImageGen",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Text-to-Image",
+        "Generative AI"
+      ],
+      "description": "웹 기반 텍스트-이미지 생성 AI 플랫폼",
+      "url": "https://aimagegen.com/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/aimagegen.png"
+    },
+    {
+      "id": 54,
+      "name": "Bing Image Creator",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Diffusion",
+        "Text-to-Image"
+      ],
+      "description": "Microsoft에서 제공하는 텍스트-이미지 생성 서비스",
+      "url": "https://www.bing.com/images/create",
+      "country": "해외",
+      "image_url": "/static/img/platforms/bingimagecreator.png"
+    },
+    {
+      "id": 55,
+      "name": "BlueWillow",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Diffusion",
+        "Generative AI"
+      ],
+      "description": "Discord 기반의 텍스트-이미지 생성 AI",
+      "url": "https://www.bluewillow.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/bluewillow.png"
+    },
+    {
+      "id": 56,
+      "name": "Bylo AI",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Text-to-Image",
+        "Generative AI"
+      ],
+      "description": "웹에서 바로 사용 가능한 텍스트-이미지 생성 도구",
+      "url": "https://bylo.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/bylo.png"
+    },
+    {
+      "id": 57,
+      "name": "Canva AI Image Generator",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Diffusion",
+        "Generative AI"
+      ],
+      "description": "Canva 디자인 툴 내에 포함된 텍스트-이미지 생성 기능",
+      "url": "https://www.canva.com/ai-image-generator/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/canvaaiimagegenerator.png"
+    },
+    {
+      "id": 58,
+      "name": "CGDream AI",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Diffusion"
+      ],
+      "description": "컨셉 아트 및 판타지 스타일 이미지 생성 플랫폼",
+      "url": "https://cgdream.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/cgdream.png"
+    },
+    {
+      "id": 59,
+      "name": "Craiyon",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Text-to-Image"
+      ],
+      "description": "구 DALL·E Mini로 알려진 무료 텍스트-이미지 생성기",
+      "url": "https://www.craiyon.com/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/craiyon.png"
+    },
+    {
+      "id": 60,
+      "name": "DALL·E 3",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Diffusion",
+        "Generative AI"
+      ],
+      "description": "OpenAI에서 제공하는 고품질 텍스트-이미지 생성 모델",
+      "url": "https://openai.com/dall-e",
+      "country": "해외",
+      "image_url": "/static/img/platforms/dalle3.png"
+    },
+    {
+      "id": 61,
+      "name": "Deep Dream Generator",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Text-to-Image",
+        "Style Transfer"
+      ],
+      "description": "텍스트 및 스타일 기반 이미지 생성 플랫폼",
+      "url": "https://deepdreamgenerator.com/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/deepdreamgenerator.png"
+    },
+    {
+      "id": 62,
+      "name": "Deep AI Image Generator",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Text-to-Image"
+      ],
+      "description": "API와 웹을 제공하는 간단한 이미지 생성 AI",
+      "url": "https://deepai.org/machine-learning-model/text2img",
+      "country": "해외",
+      "image_url": "/static/img/platforms/deepaiimagegenerator.png"
+    },
+    {
+      "id": 63,
+      "name": "Dream by WOMBO",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Diffusion"
+      ],
+      "description": "모바일 및 웹에서 사용 가능한 대중적인 이미지 생성 앱",
+      "url": "https://www.wombo.art/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/dreambywombo.png"
+    },
+    {
+      "id": 64,
+      "name": "DreamStudio",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Stable Diffusion"
+      ],
+      "description": "Stability AI에서 제공하는 공식 Stable Diffusion 웹 플랫폼",
+      "url": "https://dreamstudio.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/dreamstudio.png"
+    },
+    {
+      "id": 65,
+      "name": "Ideogram",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Diffusion"
+      ],
+      "description": "텍스트 표현력이 뛰어난 텍스트-이미지 생성 AI",
+      "url": "https://ideogram.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/ideogram.png"
+    },
+    {
+      "id": 66,
+      "name": "Leonardo AI",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Diffusion",
+        "Fine-tuning"
+      ],
+      "description": "게임·콘셉트 아트에 특화된 이미지 생성 플랫폼",
+      "url": "https://leonardo.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/leonardo.png"
+    },
+    {
+      "id": 67,
+      "name": "NightCafe Studio",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Diffusion",
+        "Generative AI"
+      ],
+      "description": "다양한 모델을 선택해 생성 가능한 이미지 플랫폼",
+      "url": "https://nightcafe.studio/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/nightcafestudio.png"
+    },
+    {
+      "id": 68,
+      "name": "Playground AI",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Stable Diffusion"
+      ],
+      "description": "간편한 UI를 제공하는 텍스트-이미지 생성 플랫폼",
+      "url": "https://playgroundai.com/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/playground.png"
+    },
+    {
+      "id": 69,
+      "name": "Getimg AI",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Stable Diffusion",
+        "Text-to-Image"
+      ],
+      "description": "다양한 Stable Diffusion 모델을 제공하는 웹 기반 이미지 생성 플랫폼",
+      "url": "https://getimg.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/getimg.png"
+    },
+    {
+      "id": 70,
+      "name": "Grok (xAI)",
+      "category": "Multimodal AI",
+      "modality": [
+        "Text",
+        "Image"
+      ],
+      "technology": [
+        "LLM",
+        "Diffusion",
+        "Multimodal"
+      ],
+      "description": "xAI에서 개발한 멀티모달 LLM으로, 텍스트 이해와 이미지 생성 기능을 함께 제공",
+      "url": "https://x.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/grok.png"
+    },
+    {
+      "id": 71,
+      "name": "ImgGen AI",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Text-to-Image"
+      ],
+      "description": "간단한 프롬프트로 이미지를 생성할 수 있는 웹 기반 AI 도구",
+      "url": "https://imggen.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/imggen.png"
+    },
+    {
+      "id": 72,
+      "name": "Krea AI",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Realtime Diffusion",
+        "Generative AI"
+      ],
+      "description": "실시간 이미지 생성 및 스타일 제어가 가능한 크리에이티브 AI",
+      "url": "https://www.krea.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/krea.png"
+    },
+    {
+      "id": 73,
+      "name": "Mage space",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Stable Diffusion"
+      ],
+      "description": "로그인 없이 사용 가능한 웹 기반 Stable Diffusion 이미지 생성기",
+      "url": "https://www.mage.space/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/magespace.png"
+    },
+    {
+      "id": 74,
+      "name": "Magic Studio AI",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Generative AI",
+        "Image Editing"
+      ],
+      "description": "이미지 생성과 편집을 동시에 제공하는 올인원 AI 스튜디오",
+      "url": "https://magicstudio.com/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/magicstudio.png"
+    },
+    {
+      "id": 75,
+      "name": "OpenArt",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Stable Diffusion",
+        "Model Marketplace"
+      ],
+      "description": "다양한 커스텀 모델과 프롬프트를 공유할 수 있는 이미지 생성 플랫폼",
+      "url": "https://openart.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/openart.png"
+    },
+    {
+      "id": 76,
+      "name": "Seedream",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Diffusion"
+      ],
+      "description": "텍스트 입력을 기반으로 이미지를 생성하는 AI 이미지 생성 서비스",
+      "url": "https://seedream4ai.app/ko",
+      "country": "해외",
+      "image_url": "/static/img/platforms/seedream.png"
+    },
+    {
+      "id": 77,
+      "name": "Starryai",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Diffusion"
+      ],
+      "description": "모바일 중심의 간편한 텍스트-이미지 생성 플랫폼",
+      "url": "https://www.starryai.com/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/starryai.png"
+    },
+    {
+      "id": 78,
+      "name": "Stockimg AI",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Generative AI"
+      ],
+      "description": "마케팅·SNS·썸네일용 이미지를 생성하는 AI 플랫폼",
+      "url": "https://stockimg.ai/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/stockimg.png"
+    },
+    {
+      "id": 79,
+      "name": "VividGen AI",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Text-to-Image"
+      ],
+      "description": "직관적인 UI를 제공하는 텍스트-이미지 생성 AI",
+      "url": "https://www.vividgenai.com/",
+      "country": "해외",
+      "image_url": "/static/img/platforms/vividgen.png"
+    },
+    {
+      "id": 80,
+      "name": "Pixelcut AI Image Generator",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Generative AI",
+        "Design Automation"
+      ],
+      "description": "커머스 및 마케팅용 이미지 생성에 특화된 AI 도구",
+      "url": "https://www.pixelcut.ai/ai-image-generator",
+      "country": "해외",
+      "image_url": "/static/img/platforms/pixelcut.png"
+    },
+    {
+      "id": 81,
+      "name": "DiffusionBee",
+      "category": "AI 이미지 생성",
+      "modality": [
+        "Image"
+      ],
+      "technology": [
+        "Diffusion"
+      ],
+      "description": "Stable Diffusion 기반의 로컬 이미지 생성 AI 애플리케이션",
+      "url": "https://diffusionbee.com",
+      "country": "해외",
+      "image_url": "/static/img/platforms/diffusionbee.png"
+    }
+  ]
+}
+
+
+
+
