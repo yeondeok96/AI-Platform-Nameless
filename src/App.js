@@ -10,6 +10,13 @@ import "./App.css";
    HEADER
    ========================= */
 function Header({ user, onLoginClick, onLogout }) {
+  const [lang, setLang] = useState("KO");
+
+  const changeLang = (value) => {
+    setLang(value);
+    console.log("선택된 언어:", value);
+  };
+
   return (
     <header className="header">
       <div className="wrap headerin">
@@ -17,10 +24,40 @@ function Header({ user, onLoginClick, onLogout }) {
           <div className="headerlogo">LOGO</div>
         </div>
 
+        {/* ===================박유진===================  */}
         <div className="headerright">
-          <button className="headertxt" type="button">
-            번역
-          </button>
+          {/* 언어 선택 */}
+          <div className="dropdown">
+            <button
+              className="headertxt"
+              type="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+              aria-label="Language selector"
+            >
+              <i className="bi bi-globe"></i>
+            </button>
+
+            <ul className="dropdown-menu dropdown-menu-end">
+              <li>
+                <button
+                  className="dropdown-item"
+                  onClick={() => changeLang("KO")}
+                >
+                  한국어
+                </button>
+              </li>
+              <li>
+                <button
+                  className="dropdown-item"
+                  onClick={() => changeLang("EN")}
+                >
+                  English
+                </button>
+              </li>
+            </ul>
+          </div>
+          {/* ===================박유진===================  */}
 
           {!user ? (
             <button className="headertxt" type="button" onClick={onLoginClick}>
@@ -36,6 +73,7 @@ function Header({ user, onLoginClick, onLogout }) {
     </header>
   );
 }
+
 
 /* =========================
    MAIN SECTION
@@ -328,13 +366,22 @@ function Audio() {
       <div className="wrap center">
         <h2 className="title">AUDIO</h2>
 
+{/* ===================박유진===================  */}
         <div className="audio">
-          <audio controls className="audioplayer">
-            <source src="/sample.mp3" type="audio/mpeg" />
-            브라우저가 오디오 태그를 지원하지 않습니다.
-          </audio>
+          <div className="audiobox">
+            <audio
+              controls
+              controlsList="nodownload noplaybackrate"
+              className="audioplayer"
+            >
+              <source src="/sample.mp3" type="audio/mpeg" />
+              브라우저가 오디오 태그를 지원하지 않습니다.
+            </audio>
+
+          </div>
         </div>
       </div>
+{/* ===================박유진===================  */}
 
       <div className="band">
         <div className="bandin center">
@@ -371,13 +418,32 @@ function Footer() {
             <span className="footertxt">VIDEO</span>
             <span className="footertxt">AUDIO</span>
           </div>
-
+          {/* ===================박유진===================  */}
           <div className="footerright">
-            <div className="snslogo">SNS LOGO</div>
+            <div className="snslogo">
+              <div className="snslogo">
+                <span aria-label="YouTube">
+                  <i className="bi bi-youtube"></i>
+                </span>
+
+                <span aria-label="Facebook">
+                  <i className="bi bi-facebook"></i>
+                </span>
+
+                <span aria-label="X">
+                  <i className="bi bi-twitter-x"></i>
+                </span>
+
+                <span aria-label="instagram">
+                  <i className="bi bi-instagram"></i>
+                </span>
+              </div>
+
+            </div>
           </div>
         </div>
       </div>
-
+      {/* ===================박유진===================  */}
       <div className="footercopy">
         <div className="wrap copy">@2025 All right reserved</div>
       </div>
