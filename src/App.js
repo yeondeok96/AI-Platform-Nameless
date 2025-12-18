@@ -391,7 +391,7 @@ function Footer() {
 export default function App() {
   const [menuselect, setmenuselect] = useState("ALL");
 
-  // ✅ 로그인 모달/유저 상태 추가
+  // 로그인 모달/유저 상태 추가
   const [authOpen, setAuthOpen] = useState(false);
   const [user, setUser] = useState(null);
 

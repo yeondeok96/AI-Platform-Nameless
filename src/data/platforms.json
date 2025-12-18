@@ -35,7 +35,7 @@
     },
     {
       "id": 3,
-      "name": "Luma Dream Machine",
+      "name": "Luma",
       "category": "AI 영상 생성",
       "modality": [
         "Video"
